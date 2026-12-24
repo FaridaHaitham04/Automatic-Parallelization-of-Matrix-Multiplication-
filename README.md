@@ -35,8 +35,3 @@ gcc -O2 -ffast-math -fopt-info-loop-optimized -fopt-info-loop-missed -c test_loo
 ```bash
 ./profile.sh
 ```
-
-The `-pg` build is for profiling, not the benchmark timings.
-
-## Notes
-The correctness check follows the paper's fixed all-ones-vector Freivalds-style check. It is a sanity check, not the full randomized Freivalds algorithm. GCC report wording and loop decisions can vary by compiler version and machine. The paper's environment had one vCPU, so its OpenMP thread-count runs measured overhead/noise rather than multicore speedup. Run on a multicore machine to study actual scaling.
